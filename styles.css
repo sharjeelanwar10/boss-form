@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Nunito, sans-serif;
+    background-color: #def3f4;
+    --font-color: #3a3a3a;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    background-color: #F4F8FE;
+    margin: 3rem auto;
+    width: 40rem;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* .../Form\... */
+form {
+    width: auto;
+    padding: 1rem;
+}
+
+label {
+    cursor: pointer;
+    color: var(--font-color)
+}
+
+.basic-info > label {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+.basic-info > input {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 0.5rem 0.2rem;
+}
+
+.text-area > label {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+.text-area textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid black;
+    resize: none;
+}
+
+.option-select > label {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+#select-option {
+    width: 100%;
+    background-color: white;
+    border: 1px solid black;
+    padding: 0.5rem 0.5rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.radio-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.terms-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 3rem;
+}
+
+span {
+    color: var(--font-color);
+}
+
+.terms > span {
+    display: block;
+}
+
+.terms a {
+    color: #303B58;
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.buttons > button {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: 1px solid #303B58;
+}
+
+#reset-btn {
+    color: #303B58;
+    background-color: #F4F8FE;
+}
+
+#reset-btn:hover {
+    color: white;
+    background-color: #303B58;
+    cursor: pointer;
+}
+
+#submit-btn {
+    background-color: #303B58;
+    color: white;
+}
+
+#submit-btn:hover {
+    color: #303B58;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* .../Media Queries\... */
+@media (max-width: 384px) {
+    .container {
+        width: 20rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    .terms-btn {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
